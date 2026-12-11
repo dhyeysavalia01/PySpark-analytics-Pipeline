@@ -117,7 +117,7 @@ Additional category-level revenue analysis is also performed.
 ### 1. Clone the repository
 
 ```bash
-git clone <your-repository-url>
+git clone https://github.com/dhyeysavalia01/PySpark-analytics-Pipeline
 cd pyspark_fundamentals
 ```
 
