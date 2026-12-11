@@ -118,7 +118,7 @@ Additional category-level revenue analysis is also performed.
 
 ```bash
 git clone https://github.com/dhyeysavalia01/PySpark-analytics-Pipeline
-cd pyspark_fundamentals
+cd PySpark-analytics-Pipeline
 ```
 
 ### 2. Create a virtual environment
